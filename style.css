@@ -3,3 +3,5 @@
 @media(max-width:380px){.site-header{flex-wrap:wrap}nav{gap:24px}.legal-layout aside ol{columns:1}h1{font-size:40px}}
 @media(prefers-reduced-motion:no-preference){a{transition:background-color .15s,border-color .15s}}
 @media print{.site-header,footer,aside,.skip{display:none}main{width:100%}.legal-layout{display:block}.page-heading{padding:0}article{max-width:none}a{color:inherit}.note{border:1px solid #ccc}}
+article ul{margin:14px 0;padding-left:22px;color:#37424c}
+article li{margin:8px 0}
